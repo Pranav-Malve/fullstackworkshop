@@ -1,0 +1,47 @@
+body {
+  background-color: black;
+  color: white;
+  font-size: 18px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.head {
+  background-color: whitesmoke;
+  color: gray;
+  border: 10px;
+  border-radius: 10px;
+  padding: 10px 5px 10px 5px;
+  margin: 3px;
+  overflow: visible;
+  border: 5px dashed grey;
+}
+
+
+img {
+  background-color: gray;
+  color: white;
+  padding: 10px 5px 10px 5px;
+  margin: 3px;
+  border-radius: 10px;
+}
+
+#sub{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 300;
+    text-align: center;
+    text-decoration: line-through;
+    text-transform: uppercase;
+    line-height: 1.5px;
+    letter-spacing: 2px;
+}
+
+.mount:hover {
+  height: 100px;
+  width: 100px;
+}
+
+/* *{
+    color: green ;
+} */
