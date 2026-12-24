@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <button onclick="alert('Hello student !')">Click Me</button> -->
+  
+      <input id="name" type="text" placeholder="Enter the Nme:" />
+      <button  onclick="setName()">Submit</button>
+   
+    <p id="answer"></p>
+  </body>
+  <script>
+    let name = document.getElementById("name").value;
+
+    function setName() {
+      document.getElementById("answer").innerHTML = name;
+    }
+  </script>
+  <!-- <script src="./script.js"></script> -->
+</html>
